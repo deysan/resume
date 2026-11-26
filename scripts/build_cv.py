@@ -63,7 +63,8 @@ def section(title):
     return p(clean(title), 'section')
 
 def date_range(value):
-    return clean(value.replace(' — ', ' to '))
+    # En dash with spaces; ATS read it as a range and Arial maps it to U+2013.
+    return escape(value.replace(' — ', ' – '))
 
 def link(label, url, underline=True):
     safe_url = escape(url, {'"': '&quot;'})
@@ -73,7 +74,7 @@ def link(label, url, underline=True):
 # Reuse contact labels and destinations on both pages.
 SOCIAL_CONTACTS = [
     ('Telegram @deysan', r['socials'][2]['url']),
-    ('Linkedin.com/in/deysan', r['socials'][0]['url']),
+    ('linkedin.com/in/deysan', r['socials'][0]['url']),
 ]
 
 def first_page(canvas, doc):
@@ -99,13 +100,13 @@ story = [Spacer(1, 80), section('Summary'), summary, section('Experience')]
 for item in (e for e in r['experience'] if e.get('pdf', True)):
     role = item['role'] + (f" ({item['focus']})" if item['focus'] else '')
     story.append(KeepTogether([p(clean(f"{role}, {item['company']}"), 'job'), p(date_range(item['dates']))]))
-    story.extend(bullet(text) for text in item['bullets'])
+    story.extend(bullet(text) for text in item.get('pdfBullets', item['bullets']))
 
 story += [PageBreak(), section('Skills')]
-rows = [[bullet(cell, 'skill') for cell in row] for row in r['pdf']['skillRows']]
+rows = [[bullet(cell, 'skill') if cell else '' for cell in row] for row in r['pdf']['skillRows']]
 table = Table(rows, colWidths=[WIDTH/2, WIDTH/2], hAlign='LEFT')
 table.setStyle(TableStyle([('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),1.5),('VALIGN',(0,0),(-1,-1),'TOP')]))
-story += [table, section('Training & Courses')]
+story += [table, section('Courses')]
 courses = sorted(r['learning']+r['moreLearning'], key=lambda c: datetime.strptime(c['date'], '%b %Y'), reverse=True)
 for course in courses:
     provider = course['provider']
@@ -134,6 +135,6 @@ class CVDocTemplate(SimpleDocTemplate):
             self.canv.rect(0, bottom, 6, top - bottom, fill=1, stroke=0)
             self.canv.restoreState()
 
-doc = CVDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan')
+doc = CVDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan', subject='Full Stack / Product Engineer CV', keywords='Full Stack, Product Engineer, TypeScript, JavaScript, React, Next.js, Node.js, Go, PostgreSQL, MongoDB, Docker, AWS, Cloudflare, REST APIs, GraphQL, CI/CD, MCP, AI')
 doc.build(story, onFirstPage=first_page)
 print(output)
