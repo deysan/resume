@@ -123,6 +123,6 @@ if r['pdf'].get('webResumeUrl'):
     footer_links.append(('Web resume: ' + web_url.removeprefix('https://').rstrip('/'), web_url))
 story += [section('Links'), p(' &nbsp; '.join(link(label, url) for label, url in footer_links))]
 output = ROOT / 'public/Andrii_Deisan_CV.pdf'
-doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Product Engineer', author='Andrii Deisan')
+doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan')
 doc.build(story, onFirstPage=first_page)
 print(output)

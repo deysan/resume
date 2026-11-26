@@ -10,9 +10,9 @@ export function initializeRoles(signal: AbortSignal) {
   if (!display || !first || !second || !firstDot || !secondDot) return () => {};
 
   const roles = [
-    "Product Engineer",
     "Full Stack Engineer",
-    "Frontend Engineer",
+    "Product Engineer",
+    "AI-first Engineer",
   ];
   let previousRole = "";
   let previousCount = -1;

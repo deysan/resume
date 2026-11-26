@@ -1,12 +1,12 @@
 {
   "name": "Andrii Deisan",
-  "role": "Product Engineer",
-  "focus": "Product-minded",
+  "role": "Full Stack / Product Engineer",
+  "focus": "AI-first · TypeScript · Node.js",
   "location": "Ukraine",
   "email": "ideysan@gmail.com",
-  "updated": "October 2026",
-  "intro": "I build web products that improve user journeys and help teams work faster.",
-  "summary": "I’m a software engineer with 4+ years of experience building web products. I work closely with product, design, and engineering teams to turn user needs and business goals into practical solutions. My work spans experimentation, personalized journeys, checkout, and internal tools, with attention to usability, performance, testing, and maintainability.",
+  "updated": "November 2026",
+  "intro": "I build web products end to end, from React interfaces to the APIs, data and AI tooling behind them.",
+  "summary": "I’m a Full Stack / Product Engineer with 4+ years of building product web apps in TypeScript: React and Next.js on the frontend, Node.js and Go on the server. At Promova I led the Meta events signal-quality work across the browser, our Go backend and BigQuery, built Strapi (Node.js) tooling for experimentation, and shipped funnels and checkout. I work AI-first: I build MCP servers and LLM-powered tools, and develop with Claude Code and Codex while keeping specs, tests and review in my own hands.",
   "socials": [
     {
       "label": "LinkedIn",
@@ -23,33 +23,33 @@
   ],
   "focusAreas": [
     {
-      "title": "Product experiences",
-      "text": "Funnels, personalized journeys, and checkout."
+      "title": "Product features end to end",
+      "text": "Funnels, checkout and A/B-tested features, from UI to API and data."
     },
     {
-      "title": "Tools for teams",
-      "text": "Experimentation, CMS workflows, and localization automation."
+      "title": "Backend & data",
+      "text": "Go/Fiber and Node.js services, MongoDB, SQL and BigQuery, webhooks and event pipelines."
     },
     {
-      "title": "AI-assisted engineering",
-      "text": "Claude Code, Codex, and MCP workflows with human review and validation."
+      "title": "AI engineering",
+      "text": "MCP servers, OpenAI-based tools and AI-first development with Claude Code and Codex."
     }
   ],
   "impact": [
     {
+      "value": "7.7 → 8.3",
+      "title": "Purchase Event Match Quality",
+      "text": "Led Meta Pixel/CAPI signal quality across the browser, the Go backend and BigQuery."
+    },
+    {
+      "value": "8+ s → ms",
+      "title": "Faster CMS content",
+      "text": "Replaced unbounded deep population with selective populate and fixed out-of-memory crashes (colleague-reported)."
+    },
+    {
       "value": "6 steps → 1 click",
       "title": "Simpler experimentation",
-      "text": "Built Strapi/GrowthBook tooling that simplified the team’s experimentation workflow."
-    },
-    {
-      "value": "8 hours → 5 min",
-      "title": "Faster localization",
-      "text": "Automated localized sales-page duplication. Time estimate provided by the product manager."
-    },
-    {
-      "value": "+60%",
-      "title": "Paywall-to-purchase conversion",
-      "text": "Team-reported relative increase for Scratch Promocode, where I implemented product updates."
+      "text": "Built Strapi/GrowthBook tooling; testing cadence grew from 7–10 to 30–35 tests/month."
     }
   ],
   "experience": [
@@ -59,12 +59,13 @@
       "focus": "",
       "dates": "Feb 2025 — Aug 2026",
       "bullets": [
-        "Developed marketing funnels, personalized components, conditional flows, and AI Tutor frontend features with product, design, backend, and ML colleagues.",
-        "Implemented updates to Profile Summary and Scratch Promocode. Team-reported relative A/B results: +15% ARPU for Profile Summary; +40% ARPU, +60% paywall-to-purchase conversion, and −40% cancellation rate for Scratch Promocode.",
-        "Improved Solidgate checkout and Apple Pay web behavior, optimized asset/data loading, and fixed device-data handling. Added unit tests and Grafana monitoring.",
-        "Built Strapi/GrowthBook experimentation tools, CMS preview, and funnel visualization. Simplified the workflow from 6 steps to 1 click; team-reported testing cadence grew from 7–10 to 30–35 tests/month. Automated localized sales-page duplication: 8 hours to 5 minutes (PM estimate).",
-        "Improved Amplitude and Meta Pixel/CAPI delivery through frontend and targeted existing Go/Fiber changes. Team-reported Purchase Event Match Quality rose from 7.7 to 8.3/10. Wrote a Strapi cleanup migration and verified recovery with DevOps.",
-        "Developed frontend-to-CMS MCP workflows and quiz-design, creative-generation, and ad-research tools. Used Claude Code and BMAD Method for AI-assisted development."
+        "Led Meta Pixel/CAPI signal quality from June 2026 across the browser, Go/Fiber backend and BigQuery: click-ID recovery, hashed external_id, consistent value contracts. Purchase Event Match Quality 7.7 → 8.3/10.",
+        "Built a reusable Go/Fiber checkout middleware that passes the real client IP to Purchase webhooks, async and fail-safe. Traced an fbp drop to missing MongoDB indexes; fixed BigQuery attribution (purchases without ad_id 19.2% → 4.7%).",
+        "Built Strapi (Node.js) plugins and GrowthBook sync: 6 steps → 1 click, 7–10 → 30–35 tests/month; localized page duplication 8 h → 5 min (PM estimate).",
+        "Reworked Strapi content loading with selective populate and fixed out-of-memory crashes: article loading from 8+ s to milliseconds.",
+        "Shipped A/B-tested funnel features (team-reported): Profile Summary +15% ARPU; Scratch Promocode +40% ARPU, +60% paywall-to-purchase conversion, −40% cancellation rate.",
+        "Improved Solidgate checkout and Apple Pay on web; fixed device-data handling with 7 unit tests and E2E checks in Vercel previews; added Grafana monitoring.",
+        "Built AI tooling: MCP servers that turn frontend screens into Strapi schemas, creative-generation and Meta Ad Library tools, an OpenAI translation plugin and Claude Code skills for analytics. Built AI Tutor frontend features."
       ],
       "workAccount": "https://github.com/adeisan"
     },
@@ -74,11 +75,9 @@
       "focus": "",
       "dates": "Sep 2022 — Feb 2025",
       "bullets": [
-        "Built drag-and-drop page composition and public rendering so managers could assemble blog and product pages independently.",
-        "Developed e-commerce catalog, search, cart, delivery, and admin features; integrated backend APIs and blog CRUD with media and SEO fields.",
-        "Reduced client JavaScript through bundle analysis and library removal; migrated Webpack to Rspack for faster builds and development updates.",
-        "Created and maintained Zod schemas for checkout, cart, and localized blogs, linking runtime validation with TypeScript types and error handling.",
-        "Maintained React SSR, localization, and typed Redux/reselect selectors; added targeted Jest date-validation tests. Collaborated with backend, design, and QA."
+        "Led technical delivery of one of the projects as its only developer: React SSR on a Node.js/Express server, localization, Zod schemas and typed Redux selectors.",
+        "Built drag-and-drop page composition and e-commerce catalog, search, cart, delivery and admin features.",
+        "Reduced client JavaScript through bundle analysis and migrated Webpack to Rspack."
       ]
     },
     {
@@ -90,15 +89,6 @@
         "Developed React/TypeScript features, integrated REST/GraphQL APIs, and used Redux Toolkit and Effector for state management.",
         "Applied Feature-Sliced Design and collaborated with product and design teams in an agile environment."
       ]
-    },
-    {
-      "company": "Lumi-Dent",
-      "role": "Webmaster / Content Manager",
-      "focus": "",
-      "dates": "May 2018 — Jul 2021",
-      "bullets": [
-        "Updated content and HTML/CSS; configured SEO and optimized website pages for search engines."
-      ]
     }
   ],
   "skills": [
@@ -108,54 +98,73 @@
         "React",
         "Next.js",
         "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Motion",
-        "Server-side rendering (SSR)"
-      ]
-    },
-    {
-      "title": "State & data",
-      "items": [
         "React Query",
         "Redux Toolkit",
-        "reselect",
         "Zod",
+        "Server-side rendering (SSR)",
+        "i18n · Lingui"
+      ]
+    },
+    {
+      "title": "Backend",
+      "items": [
+        "Node.js",
+        "Go · Fiber",
+        "Strapi plugins",
+        "Hono",
+        "Express",
         "REST",
         "GraphQL",
-        "MongoDB"
+        "Webhooks"
       ]
     },
     {
-      "title": "CMS & experimentation",
+      "title": "Data",
       "items": [
-        "Strapi · CMS tooling",
-        "GrowthBook",
-        "A/B testing",
-        "i18n",
-        "Lingui",
-        "Node.js"
+        "MongoDB",
+        "SQL",
+        "BigQuery",
+        "SQLite · D1"
       ]
     },
     {
-      "title": "Quality & delivery",
+      "title": "Delivery & quality",
       "items": [
+        "GitHub Actions",
+        "Cloudflare Workers",
+        "Vercel",
+        "Grafana",
         "Jest",
         "Vitest",
-        "Webpack",
-        "Rspack",
-        "Git",
-        "ESLint",
-        "Oxlint"
+        "Playwright"
       ]
     },
     {
-      "title": "Analytics",
-      "items": ["Amplitude", "GTM", "Meta Pixel/CAPI", "SQL", "BigQuery"]
+      "title": "Product & analytics",
+      "items": [
+        "GrowthBook",
+        "A/B testing",
+        "Amplitude",
+        "GTM",
+        "Meta Pixel/CAPI"
+      ]
+    },
+    {
+      "title": "AI engineering",
+      "items": [
+        "MCP servers",
+        "OpenAI API",
+        "LLM-powered tools",
+        "Spec-driven development"
+      ]
     }
   ],
-  "tools": ["Claude Code", "Codex", "MCP"],
+  "tools": [
+    "Claude Code",
+    "Codex",
+    "MCP",
+    "BMAD Method"
+  ],
   "education": {
     "degree": "Master’s degree",
     "field": "Mechanical Engineering",
@@ -178,7 +187,9 @@
       "title": "Foundational courses",
       "provider": "Anthropic",
       "date": "Dec 2025"
-    },
+    }
+  ],
+  "moreLearning": [
     {
       "title": "Testing JavaScript and React applications",
       "provider": "Udemy",
@@ -188,9 +199,7 @@
       "title": "Ultimate Next.js 13 Course",
       "provider": "JavaScript Mastery",
       "date": "Nov 2023"
-    }
-  ],
-  "moreLearning": [
+    },
     {
       "title": "React+ fwdays’25 Conference",
       "provider": "Fwdays",
@@ -229,22 +238,36 @@
   ],
   "pdf": {
     "webResumeUrl": "https://deysan.github.io/resume/",
-    "summary": "Product Engineer with 4+ years building web products, connecting technical implementation with user needs and business goals. Develops funnels, personalized journeys and checkout, combining engineering judgment with product context. Experience spans testing, performance, CMS automation and targeted server-side changes. Uses AI-assisted workflows with human review and validation.",
+    "summary": "Full Stack / Product Engineer with 4+ years of commercial experience building product web apps with TypeScript, React and Next.js, plus server-side work in Go and Node.js. At Promova led the Meta events signal-quality workstream across browser, Go backend and BigQuery (Purchase Event Match Quality 7.7 → 8.3/10), alongside funnels, checkout and Strapi CMS tooling. Builds AI tooling (MCP servers, LLM and image-generation integrations) and works AI-first with Claude Code, Codex and the BMAD Method, keeping specs, tests and review in own hands.",
     "skillRows": [
-      ["React · Next.js", "Strapi · CMS tooling"],
-      ["TypeScript · JavaScript", "GrowthBook · A/B testing"],
-      ["HTML · CSS", "Node.js"],
-      ["React Query", "Webpack · Rspack"],
-      ["Redux · Redux Toolkit · reselect", "Git"],
-      ["Zod", "ESLint · Oxlint"],
       [
-        "Internationalization (i18n) · Lingui",
+        "React · Next.js · TypeScript",
+        "Node.js · Strapi plugins · Hono · Express"
+      ],
+      [
+        "React Query · Redux Toolkit · Zod",
+        "Go · Fiber"
+      ],
+      [
+        "SSR · i18n (Lingui)",
+        "REST · GraphQL · webhooks"
+      ],
+      [
+        "MongoDB · SQL · BigQuery · SQLite/D1",
+        "GitHub Actions · Cloudflare Workers · Vercel"
+      ],
+      [
+        "Jest · Vitest · Playwright",
+        "Grafana · Prometheus"
+      ],
+      [
+        "GrowthBook · A/B testing",
         "Amplitude · GTM · Meta Pixel/CAPI"
       ],
-      ["REST · GraphQL", "SQL · BigQuery"],
-      ["Jest · Vitest", "MongoDB"],
-      ["Motion (React animations)", "AI-assisted development"],
-      ["Server-side rendering (SSR)", "Claude Code · Codex · MCP"]
+      [
+        "MCP servers · OpenAI API · LLM tools",
+        "Claude Code · Codex · BMAD Method"
+      ]
     ],
     "locationLabel": "Ukraine · Remote"
   }
