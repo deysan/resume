@@ -79,6 +79,7 @@ SOCIAL_CONTACTS = [
 def first_page(canvas, doc):
     canvas.saveState()
     canvas.drawImage(str(ROOT / 'assets/cv-portrait.jpg'), MARGIN, A4[1]-VERTICAL_MARGIN-72, 72, 72, preserveAspectRatio=True, mask='auto')
+    canvas.setFillColor(BLUE)
     canvas.setFont('Heading', 20)
     canvas.drawString(MARGIN+77, A4[1]-VERTICAL_MARGIN-19, r['name'])
     canvas.setFont('CV', 12)
@@ -127,7 +128,7 @@ class CVDocTemplate(SimpleDocTemplate):
         # measured from where the summary actually ended on page 1.
         if flowable is summary:
             top = A4[1] - VERTICAL_MARGIN
-            bottom = self.frame._y - 6
+            bottom = self.frame._y
             self.canv.saveState()
             self.canv.setFillColor(BLUE)
             self.canv.rect(0, bottom, 6, top - bottom, fill=1, stroke=0)

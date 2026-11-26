@@ -1,4 +1,4 @@
-/* Role display, unified icons, and screen refinements. */
+/* Role display, unified icons, and screen/print refinements. */
 .icon {
   display: block;
   width: 20px;
@@ -90,5 +90,13 @@
     .job-bullets li {
       font-size: 14px;
     }
+  }
+}
+@media print {
+  .hero-role .role-row {
+    display: none !important;
+  }
+  .hero-role::after {
+    content: "Product Engineer.";
   }
 }

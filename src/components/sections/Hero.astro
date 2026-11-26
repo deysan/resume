@@ -3,7 +3,7 @@ import type { Resume } from "../../types/resume";
 import ContactLinks from "../ContactLinks.astro";
 import DownloadCvLink from "../ui/DownloadCvLink.astro";
 import Icon from "../ui/Icon.astro";
-import HeroRole from "../ui/HeroRole.astro";
+import RotatingRole from "../ui/RotatingRole.astro";
 import { Image } from "astro:assets";
 import portrait from "../../assets/andrii-deisan.jpg";
 
@@ -31,7 +31,7 @@ const surname = nameParts.pop();
     </div>
     <div class="card hero-copy">
       <p class="eyebrow">{resume.focus}</p>
-      <HeroRole />
+      <RotatingRole />
       <p class="intro">{resume.intro}</p>
     </div>
     <div class="card hero-actions">

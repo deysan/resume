@@ -29,10 +29,7 @@ import resume from "../data/resume.json";
       <Profile summary={resume.summary} focusAreas={resume.focusAreas} />
       <Impact impact={resume.impact} />
       <div class="detail-grid">
-        <div class="main-column">
-          <Experience experience={resume.experience} />
-          <Languages languages={resume.languages} />
-        </div>
+        <Experience experience={resume.experience} />
         <div class="sidebar">
           <Skills skills={resume.skills} />
           <AiTools tools={resume.tools} />
@@ -41,6 +38,7 @@ import resume from "../data/resume.json";
             learning={resume.learning}
             moreLearning={resume.moreLearning}
           />
+          <Languages languages={resume.languages} />
         </div>
       </div>
       <Projects />
