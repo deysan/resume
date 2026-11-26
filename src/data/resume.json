@@ -120,12 +120,7 @@
     },
     {
       "title": "Data",
-      "items": [
-        "MongoDB",
-        "SQL",
-        "BigQuery",
-        "SQLite · D1"
-      ]
+      "items": ["MongoDB", "SQL", "BigQuery", "SQLite · D1"]
     },
     {
       "title": "Delivery & quality",
@@ -159,12 +154,7 @@
       ]
     }
   ],
-  "tools": [
-    "Claude Code",
-    "Codex",
-    "MCP",
-    "BMAD Method"
-  ],
+  "tools": ["Claude Code", "Codex", "MCP", "BMAD Method"],
   "education": {
     "degree": "Master’s degree",
     "field": "Mechanical Engineering",
@@ -244,26 +234,14 @@
         "React · Next.js · TypeScript",
         "Node.js · Strapi plugins · Hono · Express"
       ],
-      [
-        "React Query · Redux Toolkit · Zod",
-        "Go · Fiber"
-      ],
-      [
-        "SSR · i18n (Lingui)",
-        "REST · GraphQL · webhooks"
-      ],
+      ["React Query · Redux Toolkit · Zod", "Go · Fiber"],
+      ["SSR · i18n (Lingui)", "REST · GraphQL · webhooks"],
       [
         "MongoDB · SQL · BigQuery · SQLite/D1",
         "GitHub Actions · Cloudflare Workers · Vercel"
       ],
-      [
-        "Jest · Vitest · Playwright",
-        "Grafana · Prometheus"
-      ],
-      [
-        "GrowthBook · A/B testing",
-        "Amplitude · GTM · Meta Pixel/CAPI"
-      ],
+      ["Jest · Vitest · Playwright", "Grafana · Prometheus"],
+      ["GrowthBook · A/B testing", "Amplitude · GTM · Meta Pixel/CAPI"],
       [
         "MCP servers · OpenAI API · LLM tools",
         "Claude Code · Codex · BMAD Method"
