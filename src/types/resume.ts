@@ -1,6 +1,7 @@
 import type resume from "../data/resume.json";
 
 export type Resume = typeof resume;
-export type Experience = Resume["experience"][number];
+/** `pdf: false` keeps an entry on the website but out of the generated CV PDF. */
+export type Experience = Resume["experience"][number] & { pdf?: boolean };
 export type Course =
   Resume["learning"][number] | Resume["moreLearning"][number];

@@ -89,6 +89,16 @@
         "Developed React/TypeScript features, integrated REST/GraphQL APIs, and used Redux Toolkit and Effector for state management.",
         "Applied Feature-Sliced Design and collaborated with product and design teams in an agile environment."
       ]
+    },
+    {
+      "company": "Lumi-Dent",
+      "role": "Webmaster / Content Manager",
+      "focus": "",
+      "dates": "May 2018 — Jul 2021",
+      "bullets": [
+        "Updated content and HTML/CSS; configured SEO and optimized website pages for search engines."
+      ],
+      "pdf": false
     }
   ],
   "skills": [

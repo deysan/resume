@@ -1,4 +1,4 @@
-/* Role display, unified icons, and screen/print refinements. */
+/* Role display, unified icons, and screen refinements. */
 .icon {
   display: block;
   width: 20px;
@@ -41,16 +41,6 @@
   color: #a9bbff;
 }
 @media screen {
-  .reading-progress {
-    position: fixed;
-    z-index: 30;
-    inset: 0 0 auto;
-    height: 3px;
-    background: #a9bbff;
-    transform: scaleX(0);
-    transform-origin: left;
-    pointer-events: none;
-  }
   .hero-arrow .icon {
     width: 96px;
     height: 96px;
@@ -100,19 +90,5 @@
     .job-bullets li {
       font-size: 14px;
     }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reading-progress {
-      display: none;
-    }
-  }
-}
-@media print {
-  .reading-progress,
-  .hero-role .role-row {
-    display: none !important;
-  }
-  .hero-role::after {
-    content: "Product Engineer.";
   }
 }

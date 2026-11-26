@@ -78,9 +78,6 @@ SOCIAL_CONTACTS = [
 
 def first_page(canvas, doc):
     canvas.saveState()
-    # Blue edge accent alongside the header and summary.
-    canvas.setFillColor(BLUE)
-    canvas.rect(0, A4[1]-VERTICAL_MARGIN-177, 6, 177, fill=1, stroke=0)
     canvas.drawImage(str(ROOT / 'assets/cv-portrait.jpg'), MARGIN, A4[1]-VERTICAL_MARGIN-72, 72, 72, preserveAspectRatio=True, mask='auto')
     canvas.setFont('Heading', 20)
     canvas.drawString(MARGIN+77, A4[1]-VERTICAL_MARGIN-19, r['name'])
@@ -96,8 +93,9 @@ def first_page(canvas, doc):
     contact.drawOn(canvas, A4[0]-MARGIN-210, A4[1]-VERTICAL_MARGIN-height-8)
     canvas.restoreState()
 
-story = [Spacer(1, 80), section('Summary'), p(clean(r['pdf']['summary'])), section('Experience')]
-for item in r['experience']:
+summary = p(clean(r['pdf']['summary']))
+story = [Spacer(1, 80), section('Summary'), summary, section('Experience')]
+for item in (e for e in r['experience'] if e.get('pdf', True)):
     role = item['role'] + (f" ({item['focus']})" if item['focus'] else '')
     story.append(KeepTogether([p(clean(f"{role}, {item['company']}"), 'job'), p(date_range(item['dates']))]))
     story.extend(bullet(text) for text in item['bullets'])
@@ -123,6 +121,18 @@ if r['pdf'].get('webResumeUrl'):
     footer_links.append(('Web resume: ' + web_url.removeprefix('https://').rstrip('/'), web_url))
 story += [section('Links'), p(' &nbsp; '.join(link(label, url) for label, url in footer_links))]
 output = ROOT / 'public/Andrii_Deisan_CV.pdf'
-doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan')
+class CVDocTemplate(SimpleDocTemplate):
+    def afterFlowable(self, flowable):
+        # Blue edge accent from the header down to the end of the summary,
+        # measured from where the summary actually ended on page 1.
+        if flowable is summary:
+            top = A4[1] - VERTICAL_MARGIN
+            bottom = self.frame._y - 6
+            self.canv.saveState()
+            self.canv.setFillColor(BLUE)
+            self.canv.rect(0, bottom, 6, top - bottom, fill=1, stroke=0)
+            self.canv.restoreState()
+
+doc = CVDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan')
 doc.build(story, onFirstPage=first_page)
 print(output)

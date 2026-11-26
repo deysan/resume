@@ -12,6 +12,7 @@
   align-items: start;
 }
 
+.main-column,
 .experience-list,
 .sidebar {
   display: flex;
