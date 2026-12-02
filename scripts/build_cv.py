@@ -102,7 +102,10 @@ for item in (e for e in r['experience'] if e.get('pdf', True)):
     story.append(KeepTogether([p(clean(f"{role}, {item['company']}"), 'job'), p(date_range(item['dates']))]))
     story.extend(bullet(text) for text in item.get('pdfBullets', item['bullets']))
 
-story += [PageBreak(), section('Skills')]
+story += [PageBreak(), section('Projects')]
+for proj in r['pdf'].get('projects', []):
+    story.append(KeepTogether([p(clean(proj['title'])+' ('+clean(proj['context'])+')', 'job'), bullet(proj['text'])]))
+story.append(section('Skills'))
 rows = [[bullet(cell, 'skill') if cell else '' for cell in row] for row in r['pdf']['skillRows']]
 table = Table(rows, colWidths=[WIDTH/2, WIDTH/2], hAlign='LEFT')
 table.setStyle(TableStyle([('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),1.5),('VALIGN',(0,0),(-1,-1),'TOP')]))
@@ -117,7 +120,7 @@ for course in courses:
 story.append(section('Education'))
 e = r['education']
 story += [p(clean(e['institution'])+', '+date_range(e['dates']), 'job'), p(clean(e['degree']+'; '+e['field']))]
-story += [section('Languages'), p(', '.join(clean(l['name']+' - '+l['level']) for l in r['languages']))]
+story.append(p('Languages: '+', '.join(clean(l['name']+' - '+l['level']) for l in r['languages'])))
 footer_links = list(SOCIAL_CONTACTS)
 if r['pdf'].get('webResumeUrl'):
     web_url = r['pdf']['webResumeUrl']

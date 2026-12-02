@@ -6,7 +6,7 @@
   "email": "ideysan@gmail.com",
   "updated": "December 2026",
   "intro": "I build web products end to end, from React interfaces to the APIs, data and AI tooling behind them.",
-  "summary": "I’m a Full Stack / Product Engineer with 4+ years of building product web apps in TypeScript: React and Next.js on the frontend, Node.js and Go on the server. At Promova I led the Meta events signal-quality work across the browser, our Go backend and BigQuery, built Strapi (Node.js) tooling for experimentation, and shipped funnels and checkout. I work AI-first: I build MCP servers and LLM-powered tools, and develop with Claude Code and Codex while keeping specs, tests and review in my own hands.",
+  "summary": "I’m a Full Stack / Product Engineer with 4+ years of building product web apps in TypeScript: React and Next.js on the frontend, Node.js and Go on the server. At Promova I led the Meta events signal-quality work across the browser, our Go backend and BigQuery, built Strapi (Node.js) tooling for experimentation, and shipped funnels and checkout. Recently built two NestJS + PostgreSQL backends end to end (REST with TypeORM and JWT auth; type-safe tRPC + Drizzle with a Next.js frontend, deployed to AWS and Vercel). I work AI-first: I build MCP servers and LLM-powered tools, and develop with Claude Code and Codex while keeping specs, tests and review in my own hands.",
   "socials": [
     {
       "label": "LinkedIn",
@@ -28,7 +28,7 @@
     },
     {
       "title": "Backend & data",
-      "text": "Go/Fiber and Node.js services, MongoDB, SQL and BigQuery, webhooks and event pipelines."
+      "text": "Node.js (NestJS) and Go/Fiber services, PostgreSQL and MongoDB, BigQuery, webhooks and event pipelines."
     },
     {
       "title": "AI engineering",
@@ -92,6 +92,7 @@
     },
     {
       "company": "Lumi-Dent",
+      "pdf": false,
       "role": "Webmaster / Content Manager",
       "focus": "",
       "dates": "May 2018 — Jul 2021",
@@ -227,12 +228,14 @@
     {
       "title": "Testing JavaScript and React applications",
       "provider": "Udemy",
-      "date": "Apr 2024"
+      "date": "Apr 2024",
+      "pdf": false
     },
     {
       "title": "Ultimate Next.js 13 Course",
       "provider": "JavaScript Mastery",
-      "date": "Nov 2023"
+      "date": "Nov 2023",
+      "pdf": false
     },
     {
       "title": "React+ fwdays’25 Conference",
@@ -253,7 +256,8 @@
     {
       "title": "Junior Frontend Developer",
       "provider": "Result School",
-      "date": "May 2022"
+      "date": "May 2022",
+      "pdf": false
     },
     {
       "title": "HTML & CSS & JS",
@@ -274,7 +278,24 @@
   ],
   "pdf": {
     "webResumeUrl": "https://deysan.github.io/resume/",
-    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript, React and Next.js, with backend work in Node.js and Go. At Promova led Meta events signal quality across the browser, Go backend and BigQuery (Event Match Quality 7.7 to 8.3/10) and built Strapi CMS tooling for experiments. Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex, owning specs, tests and code review.",
+    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript, React and Next.js, with backend work in Node.js and Go. At Promova led Meta events signal quality across the browser, Go backend and BigQuery (Event Match Quality 7.7 to 8.3/10) and built Strapi CMS tooling for experiments. Recently built two NestJS + PostgreSQL backends end to end (REST with TypeORM and JWT auth; type-safe tRPC + Drizzle with a Next.js frontend, deployed to AWS and Vercel). Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex, owning specs, tests and code review.",
+    "projects": [
+      {
+        "title": "Instagram-style full-stack app",
+        "context": "Udemy course project, Dec 2026",
+        "text": "NestJS, Next.js and tRPC end to end; PostgreSQL + Drizzle, Better Auth, Turborepo; S3, AWS Elastic Beanstalk and Vercel with CI/CD."
+      },
+      {
+        "title": "Medium-like REST API",
+        "context": "Udemy course project, Nov 2026",
+        "text": "Articles, tags, profiles and auth with NestJS, TypeORM, PostgreSQL and JWT."
+      },
+      {
+        "title": "Unicorn: quiz & funnel analytics",
+        "context": "Pet project",
+        "text": "Quiz funnel with an analytics report: React, Hono API on Cloudflare Workers, D1/SQLite, Zod, Vitest, Playwright, CI."
+      }
+    ],
     "skillRows": [
       [
         "React, Next.js, TypeScript, JavaScript",
