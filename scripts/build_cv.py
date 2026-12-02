@@ -107,11 +107,12 @@ rows = [[bullet(cell, 'skill') if cell else '' for cell in row] for row in r['pd
 table = Table(rows, colWidths=[WIDTH/2, WIDTH/2], hAlign='LEFT')
 table.setStyle(TableStyle([('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),1.5),('VALIGN',(0,0),(-1,-1),'TOP')]))
 story += [table, section('Courses')]
-courses = sorted(r['learning']+r['moreLearning'], key=lambda c: datetime.strptime(c['date'], '%b %Y'), reverse=True)
+courses = sorted((c for c in r['learning']+r['moreLearning'] if c.get('pdf', True)), key=lambda c: datetime.strptime(c['date'], '%b %Y'), reverse=True)
 for course in courses:
     provider = course['provider']
-    if course.get('note'):
-        provider += ' · '+course['note'].rstrip('.').replace('Workshop practice:', 'Practice:')
+    note = course.get('pdfNote', course.get('note'))
+    if note:
+        provider += ' · '+note.rstrip('.').replace('Workshop practice:', 'Practice:')
     story.append(KeepTogether([p(clean(course['title']), 'course'), p(clean(provider)+', '+course['date'].replace(' ', '&nbsp;'))]))
 story.append(section('Education'))
 e = r['education']
@@ -135,6 +136,6 @@ class CVDocTemplate(SimpleDocTemplate):
             self.canv.rect(0, bottom, 6, top - bottom, fill=1, stroke=0)
             self.canv.restoreState()
 
-doc = CVDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan', subject='Full Stack / Product Engineer CV', keywords='Full Stack, Product Engineer, TypeScript, JavaScript, React, Next.js, Node.js, Go, PostgreSQL, MongoDB, Docker, AWS, Cloudflare, REST APIs, GraphQL, CI/CD, MCP, AI')
+doc = CVDocTemplate(str(output), pagesize=A4, leftMargin=MARGIN-6, rightMargin=MARGIN-6, topMargin=VERTICAL_MARGIN-6, bottomMargin=VERTICAL_MARGIN-6, title='Andrii Deisan - Full Stack / Product Engineer', author='Andrii Deisan', subject='Full Stack / Product Engineer CV', keywords='Full Stack, Product Engineer, TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Go, PostgreSQL, MongoDB, Docker, AWS, Cloudflare, REST APIs, GraphQL, CI/CD, MCP, AI')
 doc.build(story, onFirstPage=first_page)
 print(output)

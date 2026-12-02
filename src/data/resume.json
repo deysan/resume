@@ -4,7 +4,7 @@
   "focus": "AI-first · TypeScript · Node.js",
   "location": "Ukraine",
   "email": "ideysan@gmail.com",
-  "updated": "November 2026",
+  "updated": "December 2026",
   "intro": "I build web products end to end, from React interfaces to the APIs, data and AI tooling behind them.",
   "summary": "I’m a Full Stack / Product Engineer with 4+ years of building product web apps in TypeScript: React and Next.js on the frontend, Node.js and Go on the server. At Promova I led the Meta events signal-quality work across the browser, our Go backend and BigQuery, built Strapi (Node.js) tooling for experimentation, and shipped funnels and checkout. I work AI-first: I build MCP servers and LLM-powered tools, and develop with Claude Code and Codex while keeping specs, tests and review in my own hands.",
   "socials": [
@@ -113,6 +113,8 @@
         "TypeScript",
         "JavaScript",
         "HTML/CSS",
+        "Tailwind CSS",
+        "shadcn/ui",
         "React Query",
         "Redux Toolkit",
         "Zod",
@@ -124,18 +126,27 @@
       "title": "Backend",
       "items": [
         "Node.js",
+        "NestJS",
         "Go · Fiber",
         "Strapi plugins",
         "Hono",
         "Express",
         "REST APIs",
         "GraphQL",
+        "tRPC",
+        "JWT auth",
         "Webhooks"
       ]
     },
     {
       "title": "Data",
-      "items": ["MongoDB", "PostgreSQL", "SQL", "BigQuery", "SQLite · D1"]
+      "items": [
+        "MongoDB",
+        "PostgreSQL · TypeORM · Drizzle",
+        "SQL",
+        "BigQuery",
+        "SQLite · D1"
+      ]
     },
     {
       "title": "Delivery & quality",
@@ -182,6 +193,20 @@
   },
   "learning": [
     {
+      "title": "Build an Instagram Clone with NestJS & Next.js",
+      "provider": "Udemy",
+      "date": "Dec 2026",
+      "note": "Type-safe full-stack app: NestJS, Next.js, tRPC, PostgreSQL + Drizzle ORM, Better Auth, Turborepo; deploy to AWS (S3, Elastic Beanstalk) and Vercel with CI/CD.",
+      "pdfNote": "NestJS, Next.js, tRPC, Drizzle, AWS"
+    },
+    {
+      "title": "NestJS – Building Real Project API From Scratch",
+      "provider": "Udemy",
+      "date": "Nov 2026",
+      "note": "Medium-like REST API with NestJS, TypeORM, PostgreSQL and JWT auth.",
+      "pdfNote": "NestJS, TypeORM, PostgreSQL"
+    },
+    {
       "title": "Agentic Engineering Workflows",
       "provider": "SULICOM AI Academy",
       "date": "Oct 2026",
@@ -222,7 +247,8 @@
     {
       "title": "Redux for state management",
       "provider": "Udemy",
-      "date": "Jul 2022"
+      "date": "Jul 2022",
+      "pdf": false
     },
     {
       "title": "Junior Frontend Developer",
@@ -232,7 +258,8 @@
     {
       "title": "HTML & CSS & JS",
       "provider": "HTML Academy",
-      "date": "Jan 2018"
+      "date": "Jan 2018",
+      "pdf": false
     }
   ],
   "languages": [
@@ -251,12 +278,12 @@
     "skillRows": [
       [
         "React, Next.js, TypeScript, JavaScript",
-        "Node.js, Strapi plugins, Hono, Express"
+        "Node.js, NestJS, Strapi plugins, Hono, Express"
       ],
-      ["HTML/CSS, React Query, Redux Toolkit, Zod", "Go, Fiber"],
-      ["SSR, i18n (Lingui)", "REST APIs, GraphQL, webhooks"],
+      ["HTML/CSS, Tailwind, React Query, Redux Toolkit, Zod", "Go, Fiber"],
+      ["SSR, i18n (Lingui)", "REST APIs, GraphQL, tRPC, JWT auth, webhooks"],
       [
-        "MongoDB, PostgreSQL, SQL, BigQuery, SQLite",
+        "MongoDB, PostgreSQL (TypeORM, Drizzle), SQL, BigQuery, SQLite",
         "CI/CD (GitHub Actions), Docker"
       ],
       ["Jest, Vitest, Playwright", "Cloudflare (Workers, D1), AWS, Vercel"],
