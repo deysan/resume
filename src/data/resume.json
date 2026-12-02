@@ -195,6 +195,7 @@
   "learning": [
     {
       "title": "Build an Instagram Clone with NestJS & Next.js",
+      "pdf": false,
       "provider": "Udemy",
       "date": "Dec 2026",
       "note": "Type-safe full-stack app: NestJS, Next.js, tRPC, PostgreSQL + Drizzle ORM, Better Auth, Turborepo; deploy to AWS (S3, Elastic Beanstalk) and Vercel with CI/CD.",
@@ -202,6 +203,7 @@
     },
     {
       "title": "NestJS – Building Real Project API From Scratch",
+      "pdf": false,
       "provider": "Udemy",
       "date": "Nov 2026",
       "note": "Medium-like REST API with NestJS, TypeORM, PostgreSQL and JWT auth.",

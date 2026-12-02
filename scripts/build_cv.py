@@ -120,7 +120,7 @@ for course in courses:
 story.append(section('Education'))
 e = r['education']
 story += [p(clean(e['institution'])+', '+date_range(e['dates']), 'job'), p(clean(e['degree']+'; '+e['field']))]
-story.append(p('Languages: '+', '.join(clean(l['name']+' - '+l['level']) for l in r['languages'])))
+story += [section('Languages'), p(', '.join(clean(l['name']+' - '+l['level']) for l in r['languages']))]
 footer_links = list(SOCIAL_CONTACTS)
 if r['pdf'].get('webResumeUrl'):
     web_url = r['pdf']['webResumeUrl']
