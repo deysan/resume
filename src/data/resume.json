@@ -298,7 +298,7 @@
       },
       {
         "title": "Unicorn: quiz & funnel analytics",
-        "context": "Pet project",
+        "context": "Oct–Nov 2026",
         "text": "Quiz funnel with an analytics report: React, Hono API on Cloudflare Workers, D1/SQLite, Zod, Vitest, Playwright, CI."
       }
     ],
