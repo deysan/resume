@@ -1,4 +1,5 @@
 import type { ImageMetadata } from "astro";
+import conduit from "../assets/projects/conduit.png";
 import mirrorCube from "../assets/projects/mirror-cube.webp";
 import unicornReport from "../assets/projects/unicorn-report.png";
 
@@ -21,6 +22,32 @@ interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: "conduit",
+    name: "Conduit",
+    subtitle: "Full-stack RealWorld app",
+    category: "Full-stack project",
+    description:
+      "A Medium-style blogging platform built end to end: a NestJS + PostgreSQL REST API and a server-rendered React client, both validated by the official RealWorld test suites in CI.",
+    detail:
+      "The client keeps the JWT in an httpOnly cookie that only its server functions read, so the token never reaches the browser. API types are generated from the backend’s OpenAPI spec.",
+    technologies: [
+      "NestJS",
+      "PostgreSQL",
+      "TypeORM",
+      "TanStack Start",
+      "React 19",
+      "Docker",
+    ],
+    testing:
+      "13/13 official API test specs (Hurl) · 92 official e2e tests (Playwright) · GitHub Actions CI",
+    image: conduit,
+    imageAlt: "Conduit home page with the global article feed and popular tags",
+    imageFocus: "top",
+    repository: "https://github.com/deysan/tanstack-start-realworld",
+    demo: "https://conduit-tanstack-start.netlify.app",
+    note: "Backend: github.com/deysan/nestjs-realworld-api · Swagger docs on Render.",
+  },
   {
     id: "unicorn",
     name: "Unicorn",

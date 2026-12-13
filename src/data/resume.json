@@ -6,7 +6,7 @@
   "email": "ideysan@gmail.com",
   "updated": "December 2026",
   "intro": "I build web products end to end, from React interfaces to the APIs, data and AI tooling behind them.",
-  "summary": "I’m a Full Stack / Product Engineer with 4+ years of building product web apps in TypeScript: React and Next.js on the frontend, Node.js and Go on the server. At Promova I led the Meta events signal-quality work across the browser, our Go backend and BigQuery, built Strapi (Node.js) tooling for experimentation, and shipped funnels and checkout. Recently built two NestJS + PostgreSQL backends end to end (REST with TypeORM and JWT auth; type-safe tRPC + Drizzle with a Next.js frontend, deployed to AWS and Vercel). I work AI-first: I build MCP servers and LLM-powered tools, and develop with Claude Code and Codex while keeping specs, tests and review in my own hands.",
+  "summary": "I’m a Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova I owned Meta analytics across the browser, our Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently I built two full-stack apps end to end on NestJS and PostgreSQL. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex.",
   "socials": [
     {
       "label": "LinkedIn",
@@ -39,7 +39,7 @@
     {
       "value": "7.7 → 8.3",
       "title": "Purchase Event Match Quality",
-      "text": "Led Meta Pixel/CAPI signal quality across the browser, the Go backend and BigQuery."
+      "text": "As technical owner of Meta analytics, raised signal quality with fixes across the browser, the Go backend and BigQuery."
     },
     {
       "value": "8+ s → ms",
@@ -59,13 +59,13 @@
       "focus": "",
       "dates": "Feb 2025 — Aug 2026",
       "bullets": [
-        "Led Meta Pixel/CAPI signal quality from June 2026 across the browser, Go/Fiber backend and BigQuery: click-ID recovery, hashed external_id, consistent value contracts. Purchase Event Match Quality 7.7 → 8.3/10.",
-        "Built a reusable Go/Fiber checkout middleware that passes the real client IP to Purchase webhooks, async and fail-safe. Traced an fbp drop to missing MongoDB indexes; fixed BigQuery attribution (purchases without ad_id 19.2% → 4.7%).",
-        "Built Strapi (Node.js) plugins and GrowthBook sync: 6 steps → 1 click, 7–10 → 30–35 tests/month; localized page duplication 8 h → 5 min (PM estimate).",
-        "Reworked Strapi content loading with selective populate and fixed out-of-memory crashes: article loading from 8+ s to milliseconds.",
-        "Shipped A/B-tested funnel features (team-reported): Profile Summary +15% ARPU; Scratch Promocode +40% ARPU, +60% paywall-to-purchase conversion, −40% cancellation rate.",
-        "Improved Solidgate checkout and Apple Pay on web; fixed device-data handling with 7 unit tests and E2E checks in Vercel previews; added Grafana monitoring.",
-        "Built AI tooling: MCP servers that turn frontend screens into Strapi schemas, creative-generation and Meta Ad Library tools, an OpenAI translation plugin and Claude Code skills for analytics. Built AI Tutor frontend features."
+        "Technical owner of Meta analytics (Pixel/CAPI) across the browser, Go/Fiber backend and BigQuery: investigated signal loss and shipped the fixes. Purchase Event Match Quality 7.7 → 8.3/10; purchases without ad_id 19.2% → 4.7%.",
+        "Built a reusable Go/Fiber checkout middleware that passes the real client IP to Purchase webhooks; traced an fbp drop to missing MongoDB indexes.",
+        "Turned PM pain points into Strapi (Node.js) plugins; designed and shipped GrowthBook sync: 6 steps → 1 click, 7–10 → 30–35 tests/month; localized page duplication 8 h → 5 min.",
+        "Reworked Strapi content loading with selective populate: articles from 8+ s to milliseconds, out-of-memory crashes fixed.",
+        "Shipped A/B-tested funnel features (team-reported): Profile Summary +15% ARPU; Scratch Promocode +40% ARPU, +60% paywall-to-purchase conversion.",
+        "Sped up pages with device-sized images and optimized script loading (better PageSpeed scores); built Grafana monitoring for all pages and subdomains; improved Solidgate checkout and Apple Pay on web.",
+        "AI tooling: designed a creative-generation MCP for designers (OpenAI image API plus an upload backend); co-built an MCP that generates a Strapi funnel from one prompt (previously about a week); OpenAI translation plugin."
       ],
       "workAccount": "https://github.com/adeisan"
     },
@@ -116,7 +116,7 @@
         "HTML/CSS",
         "Tailwind CSS",
         "shadcn/ui",
-        "React Query",
+        "TanStack Start · Query",
         "Redux Toolkit",
         "Zod",
         "Server-side rendering (SSR)",
@@ -133,6 +133,7 @@
         "Hono",
         "Express",
         "REST APIs",
+        "OpenAPI · Swagger",
         "GraphQL",
         "tRPC",
         "JWT auth",
@@ -145,7 +146,7 @@
         "MongoDB",
         "PostgreSQL · TypeORM · Drizzle",
         "SQL",
-        "BigQuery",
+        "BigQuery (GCP)",
         "SQLite · D1"
       ]
     },
@@ -159,6 +160,8 @@
         "Cloudflare Workers",
         "AWS",
         "Vercel",
+        "Netlify",
+        "Render",
         "Grafana",
         "Jest",
         "Vitest",
@@ -180,6 +183,7 @@
       "items": [
         "MCP servers",
         "OpenAI API",
+        "LLM integrations",
         "LLM-powered tools",
         "Spec-driven development"
       ]
@@ -280,17 +284,17 @@
   ],
   "pdf": {
     "webResumeUrl": "https://deysan.github.io/resume/",
-    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript, React and Next.js, with backend work in Node.js and Go. At Promova led Meta events signal quality across the browser, Go backend and BigQuery (Event Match Quality 7.7 to 8.3/10) and built Strapi CMS tooling for experiments. Recently built two NestJS + PostgreSQL backends end to end (REST with TypeORM and JWT auth; type-safe tRPC + Drizzle with a Next.js frontend, deployed to AWS and Vercel). Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex, owning specs, tests and code review.",
+    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova owned Meta analytics across the browser, Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently built two full-stack apps end to end on NestJS and PostgreSQL. Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex.",
     "projects": [
       {
-        "title": "Instagram-style full-stack app",
-        "context": "Udemy course project, Dec 2026",
-        "text": "NestJS, Next.js and tRPC end to end; PostgreSQL + Drizzle, Better Auth, Turborepo; S3, AWS Elastic Beanstalk and Vercel with CI/CD."
+        "title": "Conduit: full-stack RealWorld app",
+        "context": "Nov–Dec 2026",
+        "text": "NestJS + PostgreSQL/TypeORM REST API (JWT, OpenAPI) and a server-rendered React 19 client on TanStack Start with cookie-based auth. Both pass the official RealWorld test suites in GitHub Actions CI (13/13 API specs, 92 e2e tests); Docker, Render + Neon, Netlify."
       },
       {
-        "title": "Medium-like REST API",
-        "context": "Udemy course project, Nov 2026",
-        "text": "Articles, tags, profiles and auth with NestJS, TypeORM, PostgreSQL and JWT."
+        "title": "Instagram-style full-stack app",
+        "context": "Dec 2026",
+        "text": "NestJS and Next.js with tRPC, PostgreSQL + Drizzle, Better Auth, Turborepo; deployed to AWS and Vercel with CI/CD."
       },
       {
         "title": "Unicorn: quiz & funnel analytics",
@@ -303,16 +307,22 @@
         "React, Next.js, TypeScript, JavaScript",
         "Node.js, NestJS, Strapi plugins, Hono, Express"
       ],
-      ["HTML/CSS, Tailwind, React Query, Redux Toolkit, Zod", "Go, Fiber"],
-      ["SSR, i18n (Lingui)", "REST APIs, GraphQL, tRPC, JWT auth, webhooks"],
+      ["HTML/CSS, Tailwind, TanStack, Redux Toolkit, Zod", "Go, Fiber"],
+      ["SSR, i18n (Lingui)", "REST, OpenAPI, GraphQL, tRPC, JWT, webhooks"],
       [
-        "MongoDB, PostgreSQL (TypeORM, Drizzle), SQL, BigQuery, SQLite",
+        "PostgreSQL (TypeORM, Drizzle), MongoDB, SQLite",
         "CI/CD (GitHub Actions), Docker"
       ],
-      ["Jest, Vitest, Playwright", "Cloudflare (Workers, D1), AWS, Vercel"],
+      [
+        "Jest, Vitest, Playwright",
+        "AWS, Vercel, Netlify, Render, Cloudflare Workers"
+      ],
       ["GrowthBook, A/B testing", "Grafana, Prometheus"],
-      ["Amplitude, GTM, Meta Pixel/CAPI", "MCP servers, OpenAI API, LLM tools"],
-      ["", "Claude Code, Codex, BMAD Method"]
+      [
+        "Amplitude, GTM, Meta Pixel/CAPI",
+        "MCP servers, OpenAI API, LLM integrations"
+      ],
+      ["SQL, BigQuery (GCP)", "Claude Code, Codex, BMAD Method"]
     ],
     "locationLabel": "Ukraine · Remote"
   }
