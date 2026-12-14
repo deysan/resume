@@ -6,7 +6,7 @@
   "email": "ideysan@gmail.com",
   "updated": "December 2026",
   "intro": "I build web products end to end, from React interfaces to the APIs, data and AI tooling behind them.",
-  "summary": "I’m a Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova I owned Meta analytics across the browser, our Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently I built two full-stack apps end to end on NestJS and PostgreSQL. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex while keeping specs, tests and code review in my own hands.",
+  "summary": "I’m a Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova I worked on growth and monetization: I owned Meta analytics so marketing could attribute purchases to ads (Event Match Quality 7.7 → 8.3/10), shipped A/B-tested funnel features (up to +40% ARPU) and built tooling that tripled experiment cadence. Recently I built two full-stack apps end to end on NestJS and PostgreSQL; one, Conduit, is accepted into the official open-source RealWorld catalog. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex while keeping specs, tests and code review in my own hands.",
   "socials": [
     {
       "label": "LinkedIn",
@@ -24,7 +24,7 @@
   "focusAreas": [
     {
       "title": "Product features end to end",
-      "text": "Funnels, checkout and A/B-tested features, from UI to API and data."
+      "text": "Funnels, checkout and A/B-tested features measured by ARPU and conversion, from UI to API and data."
     },
     {
       "title": "Backend & data",
@@ -59,13 +59,13 @@
       "focus": "",
       "dates": "Feb 2025 — Aug 2026",
       "bullets": [
-        "Technical owner of Meta analytics (Pixel/CAPI) across the browser, Go/Fiber backend and BigQuery: investigated signal loss and shipped the fixes (click-ID recovery, hashed external_id, consistent value contracts). Purchase Event Match Quality 7.7 → 8.3/10; purchases without ad_id 19.2% → 4.7%.",
+        "Technical owner of Meta analytics (Pixel/CAPI) across the browser, Go/Fiber backend and BigQuery: investigated signal loss and shipped the fixes (click-ID recovery, hashed external_id, consistent value contracts), so marketing could see which ads drive purchases and Meta optimized campaigns on cleaner data. Purchase Event Match Quality 7.7 → 8.3/10; purchases without ad_id 19.2% → 4.7%.",
         "Built a reusable Go/Fiber checkout middleware that passes the real client IP to Purchase webhooks, async and fail-safe; traced an fbp drop to missing MongoDB indexes.",
-        "Turned PM pain points into Strapi (Node.js) plugins; designed and shipped GrowthBook sync: 6 steps → 1 click, 7–10 → 30–35 tests/month; localized page duplication 8 h → 5 min.",
+        "Turned PM pain points into Strapi (Node.js) plugins; designed and shipped GrowthBook sync: 6 steps → 1 click, so the team tested about 3× more ideas a month (7–10 → 30–35); localized page duplication 8 h → 5 min.",
         "Reworked Strapi content loading with selective populate: articles from 8+ s to milliseconds, out-of-memory crashes fixed.",
         "Shipped A/B-tested funnel features (team-reported): Profile Summary +15% ARPU; Scratch Promocode +40% ARPU, +60% paywall-to-purchase conversion, −40% cancellation rate.",
-        "Sped up pages with device-sized images and optimized script loading (better PageSpeed scores); built Grafana monitoring for all pages and subdomains; improved Solidgate checkout and Apple Pay on web, fixing device-data handling with 7 unit tests and E2E checks in Vercel previews.",
-        "AI tooling: designed a creative-generation MCP for designers (OpenAI image API plus an upload backend); co-built an MCP that generates a Strapi funnel from one prompt (previously about a week); OpenAI translation plugin. Built AI Tutor frontend features."
+        "Sped up pages with device-sized images and optimized script loading (better PageSpeed scores); built Grafana monitoring for all pages and subdomains, so issues that hurt traffic and conversion were caught and fixed quickly; improved Solidgate checkout and Apple Pay on web, fixing device-data handling with 7 unit tests and E2E checks in Vercel previews.",
+        "AI tooling: designed a creative-generation MCP for designers (OpenAI image API plus an upload backend); co-built an MCP that cut launching a new funnel in Strapi from about a week to one prompt; OpenAI translation plugin. Built AI Tutor frontend features."
       ],
       "workAccount": "https://github.com/adeisan"
     },
@@ -76,7 +76,7 @@
       "dates": "Sep 2022 — Feb 2025",
       "bullets": [
         "Led technical delivery of one of the projects as its only developer: React SSR on a Node.js/Express server, localization, Zod schemas and typed Redux selectors.",
-        "Built drag-and-drop page composition and e-commerce catalog, search, cart, delivery and admin features.",
+        "Built drag-and-drop page composition so managers could publish blog and product pages without a developer; e-commerce catalog, search, cart, delivery and admin features.",
         "Reduced client JavaScript through bundle analysis and migrated Webpack to Rspack."
       ]
     },
@@ -284,12 +284,12 @@
   ],
   "pdf": {
     "webResumeUrl": "https://deysan.github.io/resume/",
-    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova owned Meta analytics across the browser, Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently built two full-stack apps end to end on NestJS and PostgreSQL. Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex, owning specs, tests and code review.",
+    "summary": "Full Stack / Product Engineer with 4+ years building product web apps in TypeScript: React and Next.js on the frontend, Node.js (NestJS) and Go on the server. At Promova worked on growth and monetization: owned Meta analytics so marketing could attribute purchases to ads (Event Match Quality 7.7 → 8.3/10), shipped A/B-tested funnel features (up to +40% ARPU) and tooling that tripled experiment cadence. Recently built two full-stack apps end to end on NestJS and PostgreSQL; one, Conduit, is accepted into the official open-source RealWorld catalog. Works AI-first: builds MCP servers and LLM tools and develops with Claude Code and Codex, owning specs, tests and code review.",
     "projects": [
       {
         "title": "Conduit: full-stack RealWorld app",
-        "context": "Nov–Dec 2026",
-        "text": "NestJS + PostgreSQL/TypeORM REST API (JWT, OpenAPI) and a server-rendered React 19 client on TanStack Start with cookie-based auth. Both pass the official RealWorld test suites in GitHub Actions CI (13/13 API specs, 92 e2e tests); Docker, Render + Neon, Netlify."
+        "context": "open source, Nov–Dec 2026",
+        "text": "NestJS + PostgreSQL/TypeORM REST API (JWT, OpenAPI) and a server-rendered React 19 client on TanStack Start with cookie-based auth. Both pass the official RealWorld test suites in GitHub Actions CI (13/13 API specs, 92 e2e tests); Docker, Render + Neon, Netlify. Both apps are accepted into the official RealWorld catalog."
       },
       {
         "title": "Instagram-style full-stack app",

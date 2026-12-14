@@ -26,7 +26,7 @@ export const projects: Project[] = [
     id: "conduit",
     name: "Conduit",
     subtitle: "Full-stack RealWorld app",
-    category: "Full-stack project",
+    category: "Open-source full-stack project",
     description:
       "A Medium-style blogging platform built end to end: a NestJS + PostgreSQL REST API and a server-rendered React client, both validated by the official RealWorld test suites in CI.",
     detail:
@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "Docker",
     ],
     testing:
-      "13/13 official API test specs (Hurl) · 92 official e2e tests (Playwright) · GitHub Actions CI",
+      "13/13 official API test specs (Hurl) · 92 official e2e tests (Playwright) · GitHub Actions CI · Listed in the official RealWorld catalog",
     image: conduit,
     imageAlt: "Conduit home page with the global article feed and popular tags",
     imageFocus: "top",
