@@ -57,7 +57,7 @@
       "company": "Promova",
       "role": "Full-Stack Engineer",
       "focus": "",
-      "dates": "Feb 2025 — Sep 2026",
+      "dates": "Feb 2025 — Aug 2026",
       "bullets": [
         "Technical owner of Meta analytics (Pixel/CAPI) across the browser, Go/Fiber backend and BigQuery: investigated signal loss and shipped the fixes (click-ID recovery, hashed external_id, consistent value contracts), so marketing could see which ads drive purchases and Meta optimized campaigns on cleaner data. Purchase Event Match Quality 7.7 → 8.3/10; purchases without ad_id 19.2% → 4.7%.",
         "Built a reusable Go/Fiber checkout middleware that passes the real client IP to Purchase webhooks, async and fail-safe; traced an fbp drop to missing MongoDB indexes.",
